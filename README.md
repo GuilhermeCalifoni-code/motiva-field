@@ -1,4 +1,6 @@
-# MOTIVA FIELD — Sprint 4
+# Motiva Field — Roadside Vegetation Intelligence
+
+> Computer vision · Mobile field operations · FIAP/Motiva 2026 team challenge.
 
 > Plataforma para monitoramento inteligente de vegetação em rodovias, priorização de roçada e comprovação de execução em campo.
 
